@@ -1,0 +1,109 @@
+{
+  "ventanas": 15549,
+  "conductores": 10,
+  "auc_roc": {
+    "Reglas umbral fijo": 0.777,
+    "Reglas personalizadas": 0.854,
+    "Isolation Forest": 0.809,
+    "Autoencoder": 0.794,
+    "Supervisado (RF)": 0.962,
+    "Fusión IA": 0.95
+  },
+  "auc_pr": {
+    "Reglas umbral fijo": 0.683,
+    "Reglas personalizadas": 0.85,
+    "Isolation Forest": 0.786,
+    "Autoencoder": 0.691,
+    "Supervisado (RF)": 0.957,
+    "Fusión IA": 0.948
+  },
+  "sistemas": {
+    "Umbral fijo (sin IA)": {
+      "fp_total": 42,
+      "fp_por_hora": 17.59,
+      "alertas_correctas": 341,
+      "precision_alertas": 0.89,
+      "episodios_detectados": "37/37",
+      "recall_episodios": 1.0,
+      "deteccion_temprana_45s": 0.784,
+      "latencia_mediana_s": 21.3
+    },
+    "IA personalizada": {
+      "fp_total": 4,
+      "fp_por_hora": 1.68,
+      "alertas_correctas": 1374,
+      "precision_alertas": 0.997,
+      "episodios_detectados": "37/37",
+      "recall_episodios": 1.0,
+      "deteccion_temprana_45s": 0.973,
+      "latencia_mediana_s": 11.6
+    }
+  },
+  "fp_por_hora_por_causa": {
+    "Umbral fijo (sin IA)": {
+      "ninguno": 0.0,
+      "espejos": 3.0,
+      "hablar_reir": 0.0,
+      "iluminacion": 3.0,
+      "lentes": 120.0
+    },
+    "IA personalizada": {
+      "ninguno": 0.0,
+      "espejos": 9.0,
+      "hablar_reir": 0.0,
+      "iluminacion": 3.0,
+      "lentes": 0.0
+    }
+  },
+  "fp_por_fuente": {
+    "Umbral fijo (sin IA)": {
+      "microsueno": 40,
+      "bostezo": 0,
+      "cabeza_caida": 0,
+      "distraccion": 1,
+      "rostro_perdido": 1,
+      "modelo_IA": 0
+    },
+    "IA personalizada": {
+      "microsueno": 0,
+      "bostezo": 0,
+      "cabeza_caida": 0,
+      "distraccion": 1,
+      "rostro_perdido": 1,
+      "modelo_IA": 2
+    }
+  },
+  "reporte_supervisado": {
+    "normal": {
+      "precision": 0.929147465437788,
+      "recall": 0.9621808637556669,
+      "f1-score": 0.9453756886648693,
+      "support": 8382.0
+    },
+    "somnolencia": {
+      "precision": 0.9718204488778055,
+      "recall": 0.9484059381844732,
+      "f1-score": 0.9599704397093238,
+      "support": 4109.0
+    },
+    "distraccion": {
+      "precision": 0.9027632039174537,
+      "recall": 0.8440156965336821,
+      "f1-score": 0.8724015548419808,
+      "support": 3058.0
+    },
+    "accuracy": 0.9353013055501962,
+    "macro avg": {
+      "precision": 0.9345770394110158,
+      "recall": 0.9182008328246073,
+      "f1-score": 0.9259158944053913,
+      "support": 15549.0
+    },
+    "weighted avg": {
+      "precision": 0.9352353307169603,
+      "recall": 0.9353013055501962,
+      "f1-score": 0.934880797084142,
+      "support": 15549.0
+    }
+  }
+}

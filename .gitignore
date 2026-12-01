@@ -1,0 +1,14 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Datos personales del conductor (logs y calibracion facial)
+src/logs/
+src/profiles/
+
+# Secretos
+.env

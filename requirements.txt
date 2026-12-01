@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+opencv-python>=4.8        # en Raspberry Pi: opencv-python-headless si usas --headless
+mediapipe>=0.10           # Raspberry Pi 4/5 con OS de 64 bits
+matplotlib>=3.7           # solo para evaluate.py
+# Solo en Raspberry Pi:
+# gpiozero                # buzzer en GPIO
+# picamera2               # cámara oficial (sudo apt install python3-picamera2)
